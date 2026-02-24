@@ -1,0 +1,56 @@
+* {
+      box-sizing: border-box;
+    }
+
+    body{
+      font-family:"Roboto",sans-serif;
+      margin: 0 auto;
+      padding: 10px;
+    }
+
+    .container{
+      max-width: 1fr;
+      display: grid;
+      background-color: none;
+      grid-template-columns: repeat(auto-fit, minmax(320px,1fr));
+      column-gap: 16px;
+      row-gap: 16px;
+      
+    }
+      
+    
+    .item{
+      padding: 4px;
+      border-radius: 8px;
+      box-shadow:0px 0px 4px 1px rgba(0,0,0,0.2);
+      display: flex;
+      align-items: center;
+      justify-content:space-between; 
+    }
+    .item-text{
+      min-width: 0;
+      overflow-wrap:break-word ;
+    }
+    img {
+      height: auto;
+      max-width: 100%;
+      
+    }
+    a {
+      width: 70%;
+      text-decoration: none;
+      color: black;
+      font-size: 16px;
+    }
+    .pdf-icon{
+      padding:0px 0px 0px 8px;
+      width: 3rem;
+      height: auto;
+      
+    }
+    .download-icon{
+      
+      width: 2rem;
+      height: auto;
+      
+    }

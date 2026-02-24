@@ -1,0 +1,45 @@
+*{
+  box-sizing: border-box;
+  
+}
+body{
+  margin: 0 auto;
+  padding: 0 auto;
+
+}
+.sidebar-container{
+  border: 2px solid gray;
+  display: flex;
+  justify-content: flex-start; 
+  align-items: flex-start;
+  flex-direction: column;
+  background-color: black;
+  max-width: 200px;
+  width: 100%;
+  color: white;
+  
+}
+.assets,
+.nev{
+
+  /* border: 2px solid aqua; */
+  display: flex;
+  justify-content: flex-start; 
+  align-items: center;
+  flex-direction: column;
+  row-gap: 1rem;
+
+  
+}
+/* .assets{
+  position: absolute; */
+
+
+a{
+  text-decoration: none;
+  font-size: 16px;
+  color: white;
+}
+h2{
+  
+}
